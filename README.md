@@ -107,17 +107,4 @@ G2 evidence includes physical sensor acquisition, Firebase reception and prelimi
 
 G3 plans: compare lightweight ML models for powdery mildew environmental risk, provide local warning alarms, validate irrigation rules and physical valve operation, develop farmer dashboard and historical analytics, and investigate 4G/LTE connectivity for farms without Wi-Fi. Automatic ventilation is future scope. The system does not detect cucurbitacin toxins directly; irrigation aims to reduce contributing drought stress.
 
-## 9. Team contributions
 
-| Member | Contribution |
-| --- | --- |
-| Ahmed Salah | Hardware assembly and sensor integration |
-| Omar Tamer | Agricultural research, use-case definition and system architecture |
-| Adam Mostafa | ESP32 firmware and sensor calibration |
-| Ali Ayman | Prototype testing and Firebase integration |
-
-The project extends the earlier AgriTwin sensing-node baseline with connected-system integration and control firmware.
-
-## Security
-
-Never commit `secrets.h`, real passwords or Firebase database secrets. Keep `secrets.h` in `.gitignore` and rotate any previously exposed credentials. If a secret was already committed, revoke it and remove it from repository history. Prefer scoped authentication and restrictive Firebase rules for production.
